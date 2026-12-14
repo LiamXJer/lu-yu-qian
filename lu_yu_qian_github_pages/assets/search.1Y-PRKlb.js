@@ -1,0 +1,1 @@
+import{s as r}from"./storage.p4Uq6x8Q.js";const t=["公共图书馆","数字素养","绿色出行","职业教育","城市更新","健步活动"];function s(){return r.getSearchHistory()}function e(t){const s=String(t||"").trim();if(!s)return;const e=r.getSearchHistory().filter(r=>r!==s);r.saveSearchHistory([s,...e].slice(0,10))}function o(){r.saveSearchHistory([])}export{t as H,o as c,s as g,e as r};
